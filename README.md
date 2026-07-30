@@ -14,7 +14,7 @@ Try the browser-based version of this tool here:
 Before you begin, ensure you have the following installed on your machine:
 * [Node.js](https://nodejs.org/) (v18 or higher recommended)
 * [pnpm](https://pnpm.io/) package manager
-* Git
+
 
 ---
 
@@ -22,7 +22,7 @@ Before you begin, ensure you have the following installed on your machine:
 
 **1. Clone the repository:**
 ```bash
-git clone [https://github.com/YOUR-USERNAME/solana-address-generator.git](https://github.com/YOUR-USERNAME/solana-address-generator.git)
+git clone https://github.com/amanmunda-collab/solana-address-generator.git
 cd solana-address-generator
 
 ```
@@ -80,10 +80,16 @@ You can easily import your generated private key directly into the Solflare brow
 3. Select **"Import existing wallets"**.
 4. Click on **"Select Private Key"**.
 5. You will see two fields: Name and Private Key. Type any name for the wallet, and in the private key field, simply paste either your raw Base58 key or the JSON byte array.
+
+<p align="center">
+  <img src="import-keys.png" alt="Application Screenshot" width="500" height = "500">
+</p>
+
 6. Click the **"Import"** button.
 7. A new wallet will be created. Copy the wallet address shown in the extension to verify that it perfectly matches the public address our tool generated for you!
 
 ---
+
 
 ## 👥 Who Can Use This Tool?
 
